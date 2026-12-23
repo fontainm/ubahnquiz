@@ -12,3 +12,11 @@ app.use(VueConfetti)
 app.use(createPinia())
 
 app.mount('#app')
+
+/*
+ * Vienna Underground Quiz
+ * Copyright (C) 2026 Mathias Fontain
+ *
+ * Licensed under the GNU GPL-3.0-only.
+ * See LICENSE for details.
+ */
