@@ -35,5 +35,5 @@ npm run lint
 
 # License
 
-This project is licensed under the GNU General Public License v3 or later.
+This project is licensed under the GNU General Public License v3.
 See [LICENSE](LICENSE) for the full license text.
