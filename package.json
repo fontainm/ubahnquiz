@@ -13,7 +13,7 @@
   "dependencies": {
     "@vueuse/core": "^10.11.0",
     "dayjs": "^1.11.11",
-    "light-icons": "^1.0.12",
+    "light-icons": "1.0.10",
     "panzoom": "^9.4.3",
     "pinia": "^2.1.7",
     "vue": "^3.4.29",
@@ -21,14 +21,14 @@
   },
   "devDependencies": {
     "@rushstack/eslint-patch": "^1.8.0",
-    "@vitejs/plugin-vue": "^5.0.5",
-    "@vitejs/plugin-vue-jsx": "^4.0.0",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vitejs/plugin-vue-jsx": "^5.1.8",
     "@vue/eslint-config-prettier": "^9.0.0",
     "eslint": "^8.57.0",
     "eslint-plugin-vue": "^9.23.0",
     "prettier": "^3.2.5",
     "sass": "^1.77.7",
     "sass-loader": "^10.5.2",
-    "vite": "^5.3.1"
+    "vite": "^8.4.5"
   }
 }
