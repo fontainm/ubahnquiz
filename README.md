@@ -33,7 +33,9 @@ npm run lint
 - https://github.com/anvaka/panzoom
 - https://icons.lightvue.org/
 
-# License
+# Copyright & License
+
+Copyright © 2026 Mathias Fontain
 
 This project is licensed under the GNU General Public License v3.
 See [LICENSE](LICENSE) for the full license text.
