@@ -33,16 +33,7 @@ npm run lint
 - https://github.com/anvaka/panzoom
 - https://icons.lightvue.org/
 
-# TODO
+# License
 
-- Fix touchend on scroll
-- Health Check
-- local storage
-- E2E Tests
-
-# Feature Requests
-
-- Ranking
-- S-Bahn-Stationen
-- Straßenbahn-Linien
-- Bus-Linien
+This project is licensed under the GNU General Public License v3 or later.
+See [LICENSE](LICENSE) for the full license text.
